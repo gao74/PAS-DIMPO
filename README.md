@@ -1,7 +1,7 @@
 # PAS-DIMPO: Priority-Aware Adaptive Safe Diffusion-Implicit Policy Optimization for Real-Time Highway On-Ramp Merging
 # PAS-DIMPO：面向高速匝道实时汇流的优先级感知自适应安全扩散隐式策略优化算法
 # 实验环境
-![Uploading image.png…]()
+<img width="854" height="173" alt="image" src="https://github.com/user-attachments/assets/bb3f2d4b-93d4-4b04-9571-19d0c43d7c13" />
 
 ## 1. 先配置环境
 
