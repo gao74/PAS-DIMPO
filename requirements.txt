@@ -1,0 +1,9 @@
+numpy>=1.21
+torch>=1.12
+gym==0.21.0
+highway-env
+stable-baselines3==1.7.0
+tensorboardX
+scipy
+pandas
+matplotlib

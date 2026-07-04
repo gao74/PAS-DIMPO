@@ -1,0 +1,134 @@
+{
+  "experiments": [
+    {
+      "table": "Table 6",
+      "name": "table6_pas_dimpo_hard",
+      "config": "configs/experiments/table6_pas_dimpo_hard.json"
+    },
+    {
+      "table": "Table 6",
+      "name": "table6_dipo_hard",
+      "config": "configs/experiments/table6_dipo_hard.json"
+    },
+    {
+      "table": "Table 6",
+      "name": "table6_dimpo_hard",
+      "config": "configs/experiments/table6_dimpo_hard.json"
+    },
+    {
+      "table": "Table 6",
+      "name": "table6_ppo_hard",
+      "config": "configs/experiments/table6_ppo_hard.json"
+    },
+    {
+      "table": "Table 6",
+      "name": "table6_safe_ppo_hard",
+      "config": "configs/experiments/table6_safe_ppo_hard.json"
+    },
+    {
+      "table": "Table 7",
+      "name": "table7_no_soft_mask",
+      "config": "configs/experiments/table7_no_soft_mask.json"
+    },
+    {
+      "table": "Table 7",
+      "name": "table7_no_hard_mask",
+      "config": "configs/experiments/table7_no_hard_mask.json"
+    },
+    {
+      "table": "Table 8",
+      "name": "table8_low_density",
+      "config": "configs/experiments/table8_low_density.json"
+    },
+    {
+      "table": "Table 8",
+      "name": "table8_medium_density",
+      "config": "configs/experiments/table8_medium_density.json"
+    },
+    {
+      "table": "Table 8",
+      "name": "table8_high_density",
+      "config": "configs/experiments/table8_high_density.json"
+    },
+    {
+      "table": "Table 9",
+      "name": "table9_eta_0",
+      "config": "configs/experiments/table9_eta_0.json"
+    },
+    {
+      "table": "Table 9",
+      "name": "table9_eta_003",
+      "config": "configs/experiments/table9_eta_003.json"
+    },
+    {
+      "table": "Table 9",
+      "name": "table9_eta_01",
+      "config": "configs/experiments/table9_eta_01.json"
+    },
+    {
+      "table": "Table 10",
+      "name": "table10_k2",
+      "config": "configs/experiments/table10_k2.json"
+    },
+    {
+      "table": "Table 10",
+      "name": "table10_k6",
+      "config": "configs/experiments/table10_k6.json"
+    },
+    {
+      "table": "Table 10",
+      "name": "table10_k12",
+      "config": "configs/experiments/table10_k12.json"
+    },
+    {
+      "table": "Table 10",
+      "name": "table10_adaptive",
+      "config": "configs/experiments/table10_adaptive.json"
+    },
+    {
+      "table": "Table 11",
+      "name": "table11_noise_0",
+      "config": "configs/experiments/table11_noise_0.json"
+    },
+    {
+      "table": "Table 11",
+      "name": "table11_noise_003",
+      "config": "configs/experiments/table11_noise_003.json"
+    },
+    {
+      "table": "Table 11",
+      "name": "table11_noise_005",
+      "config": "configs/experiments/table11_noise_005.json"
+    },
+    {
+      "table": "Table 12",
+      "name": "table12_visibility_note",
+      "config": "configs/experiments/table12_visibility_note.json"
+    },
+    {
+      "table": "Table 13",
+      "name": "table13_short_ramp",
+      "config": "configs/experiments/table13_short_ramp.json"
+    },
+    {
+      "table": "Table 14",
+      "name": "table14_reward_ttc_low",
+      "config": "configs/experiments/table14_reward_ttc_low.json"
+    },
+    {
+      "table": "Table 14",
+      "name": "table14_reward_ttc_high",
+      "config": "configs/experiments/table14_reward_ttc_high.json"
+    },
+    {
+      "table": "Table 15",
+      "name": "table15_aggressive_hdv",
+      "config": "configs/experiments/table15_aggressive_hdv.json"
+    },
+    {
+      "table": "Table 16",
+      "name": "table16_combined_stress",
+      "config": "configs/experiments/table16_combined_stress.json"
+    }
+  ]
+}

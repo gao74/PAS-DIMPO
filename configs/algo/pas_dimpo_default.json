@@ -1,0 +1,24 @@
+{
+  "algo": "pas_dimpo",
+  "state_dim": 83,
+  "action_dim": 2,
+  "gamma": 0.99,
+  "tau": 0.005,
+  "batch_size": 256,
+  "buffer_size": 1000000,
+  "diffusion_lr": 0.0003,
+  "critic_lr": 0.0003,
+  "n_timesteps": 100,
+  "eta": 0.03,
+  "ddim_adaptive_K": [
+    2,
+    6,
+    12
+  ],
+  "replay_weights": {
+    "td": 0.5,
+    "reward_extreme": 0.2,
+    "action_volatility": 0.3
+  },
+  "mask": "hard clipping plus soft internalization"
+}

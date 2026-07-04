@@ -1,0 +1,19 @@
+name: pas_dimpo_paper
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  - pip
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - pytorch
+  - cudatoolkit=11.6
+  - pip:
+      - gym==0.21.0
+      - highway-env
+      - stable-baselines3==1.7.0
+      - tensorboardX

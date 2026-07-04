@@ -1,0 +1,37 @@
+{
+  "paper_table": "Table 11",
+  "name": "table11_noise_003",
+  "cli": {
+    "phase": "train_and_eval",
+    "env_name": "merge-pro-v0",
+    "seed": 0,
+    "num_steps": 600000,
+    "start_steps": 5000,
+    "batch_size": 256,
+    "buffer_size": 1000000,
+    "eval_interval": 5000,
+    "save_interval": 10000,
+    "eval_episodes": 10,
+    "max_steps_per_episode": 200,
+    "device": "cuda:0",
+    "base_dir": "outputs/experiments"
+  },
+  "env": {
+    "traffic_density": 3,
+    "obs_noise_std": 0.03,
+    "aggressive_hdv": false,
+    "completion_x": 450.0
+  },
+  "algo": {
+    "algo": "pas_dimpo",
+    "eta": 0.03,
+    "ddim_k_sparse": 2,
+    "ddim_k_moderate": 6,
+    "ddim_k_dense": 12,
+    "ddim_k_fixed": 8
+  },
+  "train": {},
+  "output": {
+    "experiment_name": "table11_noise_003"
+  }
+}
